@@ -1,0 +1,1 @@
+{"name":"VehicleAudioKit","tree":{"$className":"DataModel","ReplicatedStorage":{"VehicleAudioKit":{"$path":"src/VehicleAudioKit"}},"StarterPlayer":{"StarterPlayerScripts":{"VehicleAudioExample":{"$path":"examples/Demo.client.luau"}}}}}
